@@ -24,19 +24,27 @@ Identify which products, regions and channels drive revenue and profit, and how 
 - Sub-Saharan Africa is the most profitable region.
 
 ## Tools Used
-Tableau [, Excel / Python for data preparation if used]
-
-## Dataset
-[Name and link of the dataset, e.g. Kaggle]
+Tableau, Python
 
 ## Screenshots
-![Homepage](screenshots/homepage.png)
-![Executives Page](screenshots/executives.png)
-![Revenue Analysis](screenshots/revenue.png)
-![Item Analysis](screenshots/items.png)
 
-## Live Dashboard
-[Add Tableau Public link]
+<img width="994" height="795" alt="1" src="https://github.com/user-attachments/assets/ec290314-c9ef-4708-be19-5107451aaebc" />
+
+<img width="985" height="787" alt="2" src="https://github.com/user-attachments/assets/03dc97e9-e285-44ce-969f-95ab9695a3b0" />
+
+
+<img width="987" height="783" alt="3" src="https://github.com/user-attachments/assets/e09aba84-ee21-4ae5-b7cb-4f05b1e64e14" />
+
+<img width="978" height="780" alt="4" src="https://github.com/user-attachments/assets/a5751edb-eec9-48bf-ad03-44ee37da5865" />
+
+
+
+
+
+
+
+
+
 
 ## Author
 Shubham Chaudhary | [LinkedIn](https://linkedin.com/in/shubham-chaudhary-933514198)
